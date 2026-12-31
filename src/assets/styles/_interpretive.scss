@@ -240,8 +240,12 @@
 }
 
 // A heading that closes a section sits nearer the rule beneath it.
-.iw-section:has(h2:last-child) + .iw-rule {
-  margin-top: var(--spacing-md);
+.iw-section:has(h2:last-child) {
+  margin-bottom: 0;
+
+  + .iw-rule {
+    margin-top: var(--spacing-md);
+  }
 }
 
 .iw-pull {
