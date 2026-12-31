@@ -174,6 +174,9 @@
 }
 
 // Warm reading frame for a dedicated Interpretive Works essay.
+// Line height is left to the site's --line-height-body so essays read like the
+// other long-form pages. Selectors for lines inside a section are written under
+// .iw-section so the plain paragraph rule cannot override them.
 .iw-page {
   background-color: var(--iw-bg);
   min-height: 100vh;
@@ -181,6 +184,10 @@
 
 .iw-header {
   margin-bottom: var(--spacing-xl);
+
+  .back-link {
+    margin-bottom: var(--spacing-md);
+  }
 
   h1 {
     font-family: var(--font-serif);
@@ -194,23 +201,29 @@
 }
 
 .iw-article {
-  max-width: 680px;
-  font-family: var(--font-sans);
-  font-size: 1rem;
-  line-height: var(--iw-line-height-prose, 2);
+  max-width: var(--content-width);
 }
 
 .iw-section {
   margin-bottom: var(--spacing-lg);
 
-  h2 {
+  h2,
+  h3 {
     font-family: var(--font-serif);
-    font-size: clamp(1.25rem, 3vw, 1.5rem);
     font-weight: 400;
     font-style: italic;
     color: var(--iw-accent);
     line-height: 1.4;
-    margin: var(--spacing-lg) 0 var(--spacing-sm);
+  }
+
+  h2 {
+    font-size: clamp(1.25rem, 3vw, 1.5rem);
+    margin: var(--spacing-lg) 0 var(--spacing-md);
+
+    // The opening, larger question of an essay.
+    &.lead {
+      font-size: clamp(1.35rem, 3.5vw, 1.75rem);
+    }
 
     &:first-child {
       margin-top: 0;
@@ -221,14 +234,44 @@
     }
   }
 
+  h3 {
+    font-size: 1.2rem;
+    margin: 0 0 var(--spacing-sm);
+  }
+
   p {
     color: var(--text-muted);
-    line-height: var(--iw-line-height-prose, 2);
     margin: 0 0 var(--spacing-sm);
 
     &:last-child {
       margin-bottom: 0;
     }
+  }
+
+  > .section-eyebrow {
+    margin-bottom: var(--spacing-sm);
+
+    + h2 {
+      margin-top: 0;
+    }
+  }
+
+  // A line the essay sets apart.
+  .iw-pull {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: var(--text);
+    margin: var(--spacing-md) 0;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .dot-list li::before {
+    background: var(--iw-accent);
   }
 }
 
@@ -240,7 +283,7 @@
 }
 
 // A heading that closes a section sits nearer the rule beneath it.
-.iw-section:has(h2:last-child) {
+.iw-section:has(> h2:last-child) {
   margin-bottom: 0;
 
   + .iw-rule {
@@ -248,38 +291,18 @@
   }
 }
 
-.iw-pull {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.2rem;
-  color: var(--text);
-  margin: var(--spacing-md) 0;
-}
-
+// Overrides the global blockquote panel: a rule and the words, nothing behind them.
 .iw-quote {
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 1.2rem;
+  line-height: 1.6;
   color: var(--text);
+  background: none;
   border-left: 1px solid var(--iw-accent);
+  border-radius: 0;
   margin: var(--spacing-lg) 0;
   padding: 0.25rem 0 0.25rem var(--spacing-md);
-  line-height: 1.7;
-}
-
-.step-list {
-  list-style: none;
-  padding: 0;
-  margin: var(--spacing-md) 0 var(--spacing-lg);
-
-  li {
-    margin-bottom: var(--spacing-sm);
-    color: var(--text-muted);
-
-    &:last-child {
-      margin-bottom: 0;
-    }
-  }
 }
 
 .label-block {
@@ -287,12 +310,6 @@
 
   .section-eyebrow {
     margin-bottom: var(--spacing-xs);
-  }
-
-  p {
-    color: var(--text-muted);
-    line-height: var(--iw-line-height-prose, 2);
-    margin: 0;
   }
 }
 

@@ -21,6 +21,8 @@ The short version: find the page that already feels like the one you are making,
 
 Interpretive Works is allowed its own colors. `--iw-accent` and the muted prose in `_manuscript-reader.scss` are that tone. The controls around the prose are not. A chapter step on Seven Apertures and a chapter step in the handbook are the same `.pager-btn`.
 
+A dedicated essay page (Educating Perception, The Point of Power) is built from `_interpretive.scss`: `.iw-page.reading`, `.iw-header`, `.iw-article`, `.iw-section`, `.iw-rule`, `.iw-pull`, `.iw-quote`, `.iw-footer`. Paragraphs keep the site line height. Do not give an essay its own copy of these.
+
 ## Names
 
 Name the structure, not the subject.

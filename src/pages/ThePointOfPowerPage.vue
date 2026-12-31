@@ -64,16 +64,15 @@
             <div class="label-block">
               <p class="section-eyebrow">Which</p>
               <p>Which virtue or combination of virtues might fit this moment?</p>
+              <ul class="dot-list">
+                <li>Humility may remind me that I don’t know her story.</li>
+                <li>Valor may help me notice my feelings without reacting to them.</li>
+                <li>Appreciation may help me recognize an opportunity to return to coherence.</li>
+                <li>Compassion for myself reminds me that challenges are part of life.</li>
+                <li>Understanding asks what I may not yet see.</li>
+                <li>Forgiveness can help me return after a hurt.</li>
+              </ul>
             </div>
-
-            <ul class="step-list">
-              <li>Humility may remind me that I don’t know her story.</li>
-              <li>Valor may help me notice my feelings without reacting to them.</li>
-              <li>Appreciation may help me recognize an opportunity to return to coherence.</li>
-              <li>Compassion for myself reminds me that challenges are part of life.</li>
-              <li>Understanding asks what I may not yet see.</li>
-              <li>Forgiveness can help me return after a hurt.</li>
-            </ul>
 
             <div class="label-block">
               <p class="section-eyebrow">How</p>
