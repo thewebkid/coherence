@@ -210,7 +210,15 @@
     font-style: italic;
     color: var(--iw-accent);
     line-height: 1.4;
-    margin: 0 0 var(--spacing-md);
+    margin: var(--spacing-lg) 0 var(--spacing-sm);
+
+    &:first-child {
+      margin-top: 0;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
   }
 
   p {
@@ -229,6 +237,11 @@
   border-top: 1px solid var(--border);
   opacity: 0.6;
   margin: var(--spacing-xl) 0;
+}
+
+// A heading that closes a section sits nearer the rule beneath it.
+.iw-section:has(h2:last-child) + .iw-rule {
+  margin-top: var(--spacing-md);
 }
 
 .iw-pull {
