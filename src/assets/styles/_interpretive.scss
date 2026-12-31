@@ -172,3 +172,127 @@
     text-decoration: underline;
   }
 }
+
+// Warm reading frame for a dedicated Interpretive Works essay.
+.iw-page {
+  background-color: var(--iw-bg);
+  min-height: 100vh;
+}
+
+.iw-header {
+  margin-bottom: var(--spacing-xl);
+
+  h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 400;
+    font-style: italic;
+    color: var(--iw-accent);
+    margin: 0 0 var(--spacing-xs);
+    line-height: 1.25;
+  }
+}
+
+.iw-article {
+  max-width: 680px;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: var(--iw-line-height-prose, 2);
+}
+
+.iw-section {
+  margin-bottom: var(--spacing-lg);
+
+  h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.25rem, 3vw, 1.5rem);
+    font-weight: 400;
+    font-style: italic;
+    color: var(--iw-accent);
+    line-height: 1.4;
+    margin: 0 0 var(--spacing-md);
+  }
+
+  p {
+    color: var(--text-muted);
+    line-height: var(--iw-line-height-prose, 2);
+    margin: 0 0 var(--spacing-sm);
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.iw-rule {
+  border: none;
+  border-top: 1px solid var(--border);
+  opacity: 0.6;
+  margin: var(--spacing-xl) 0;
+}
+
+.iw-pull {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--text);
+  margin: var(--spacing-md) 0;
+}
+
+.iw-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--text);
+  border-left: 1px solid var(--iw-accent);
+  margin: var(--spacing-lg) 0;
+  padding: 0.25rem 0 0.25rem var(--spacing-md);
+  line-height: 1.7;
+}
+
+.step-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--spacing-md) 0 var(--spacing-lg);
+
+  li {
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-muted);
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.label-block {
+  margin: var(--spacing-md) 0;
+
+  .section-eyebrow {
+    margin-bottom: var(--spacing-xs);
+  }
+
+  p {
+    color: var(--text-muted);
+    line-height: var(--iw-line-height-prose, 2);
+    margin: 0;
+  }
+}
+
+.iw-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--border);
+
+  p {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    margin: 0;
+  }
+}

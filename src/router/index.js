@@ -302,6 +302,11 @@ const routes = [
     component: () => import('@/pages/EducatingPerceptionPage.vue'),
   },
   {
+    path: '/interpretive-works/the-point-of-power',
+    name: 'the-point-of-power',
+    component: () => import('@/pages/ThePointOfPowerPage.vue'),
+  },
+  {
     path: '/interpretive-works/:slug',
     name: 'interpretive-work',
     component: () => import('@/pages/InterpretiveWorkPage.vue'),
