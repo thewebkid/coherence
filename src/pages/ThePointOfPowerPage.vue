@@ -32,11 +32,6 @@
             <p>I’m sure many of you have read inspiring books, meditated, attended workshops, listened to wise spiritual teachers, and accumulated boundless knowledge. Yet we still find ourselves reacting automatically to life’s challenges, often from fear, judgment, frustration, and old beliefs.</p>
             <p>Why is it that all my understanding, all my wisdom, and my sincere intention to be the person I want to be seem to disappear when it matters most?</p>
             <h2>What happens in that space between what I know and how I live?</h2>
-          </section>
-
-          <hr class="iw-rule" />
-
-          <section class="iw-section">
             <p>I have spent many years exploring this space between understanding and living. Within that space is a fleeting but critical moment of choice.</p>
             <p>I think of this ability to translate what we understand into conscious behavior as behavioral intelligence.</p>
             <p>In those moments, particularly when we meet challenges, we have a choice: to repeat a familiar pattern of response or to change how we meet the moment.</p>
@@ -46,11 +41,6 @@
             <p>For me, the proof of its value lies in the lived experience that comes through practice.</p>
             <p>As my practice continued, I began to sense my reality shifting. I noticed changes in what I valued, where I placed my energy, and how I related to others. A greater sense of balance, emotional maturity, and creative freedom began to emerge. It is a quiet, self-confident power that allows me to increasingly welcome what life brings as opportunities to grow.</p>
             <p>In that regard, my life is all the proof I need.</p>
-          </section>
-
-          <hr class="iw-rule" />
-
-          <section class="iw-section">
             <p>This intersection, where we meet a challenge, calls for a practical framework to help us choose a new way to meet life.</p>
             <p>This is where the Six Heart Virtues—appreciation, compassion, humility, forgiveness, understanding, and valor—become my guiding compass. Compassion may be listening without trying to fix someone. Valor may be voicing a difficult truth to power with kindness.</p>
             <p>Let’s look at the same situation, but this time applying the virtues through a simple method called When–Which–How.</p>
@@ -83,11 +73,6 @@
 
             <p>With practice, it can take only seconds to become aware, pause, ask these three questions, and meet the moment differently. In the case of the woman mentioned earlier, perhaps I could have responded to her question with patience. Perhaps I could have kindly asked her to hold her thoughts until I had finished. Perhaps a gentle smile and a willingness to listen would have changed the quality of the encounter.</p>
             <p>The point is that I could have caught myself before responding in a way I would regret and chosen instead to express who I want to be.</p>
-          </section>
-
-          <hr class="iw-rule" />
-
-          <section class="iw-section">
             <p>Of course, we will not always catch the moment before we react. I certainly didn’t in this instance. But the moment I recognized what I had done, another opportunity presented itself.</p>
             <p>I could not change what I had said, but I could still choose what I did next.</p>
             <blockquote class="iw-quote">
@@ -97,11 +82,6 @@
             <p>The key is to catch the moment and recognize it as the point of power, where our relationship with life can shift from asking, “Why is life doing this to me?” to “What can I bring to this moment?”</p>
             <p>Perhaps what we need is not more information, knowledge, or wisdom, but to move what we already know into lived behavior.</p>
             <p class="iw-pull">This is walking our talk.</p>
-          </section>
-
-          <hr class="iw-rule" />
-
-          <section class="iw-section">
             <p>Somewhere along the way, through years of practicing this framework, something unexpected happened.</p>
             <h2>Life became my friend.</h2>
             <p>This does not mean everything goes well all the time. It means I have a way to meet whatever happens with more presence, more care, and more willingness to engage with life.</p>
